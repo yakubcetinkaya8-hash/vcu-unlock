@@ -3,3 +3,6 @@
 *.ilk
 *.exe
 !download/*.exe
+
+__pycache__/
+reports/
