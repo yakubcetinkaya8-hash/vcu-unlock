@@ -22,7 +22,7 @@ jobs:
           if ($code -ne 0) {
             git add build.log
             git commit -m "ci: build.log [skip ci]"
-            git push
+            git push origin HEAD:main
             exit 1
           }
           New-Item -ItemType Directory -Force -Path download | Out-Null
@@ -32,4 +32,5 @@ jobs:
           git add download/nyxride.exe download/nyxride.sha256
           git diff --cached --quiet; if ($LASTEXITCODE -eq 0) { exit 0 }
           git commit -m "build: nyxride.exe [skip ci]"
-          git push
+          git push origin HEAD:main
+
