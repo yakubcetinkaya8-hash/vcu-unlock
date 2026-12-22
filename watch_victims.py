@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Watch the NYXRIDE cloud for new reports and write VICTIM n folders to the desktop.
+r"""Watch the NYXRIDE cloud for new reports and write VICTIM n folders to the desktop.
 
 Usage: python watch_victims.py [--cloud https://nyxride.onrender.com] [--once]
 Run it on the host, leave it open. Every report the implant uploads (from any real PC or VM)
