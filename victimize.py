@@ -3,7 +3,7 @@
 
 Usage:
   python victimize.py                # render every report in ./reports (new ones get VICTIM n)
-  python victimize.py reports\x.json # render one report
+  python victimize.py reports/file.json  # render one report
 Server.py calls render() automatically after each exfil.
 """
 import base64, json, os, re, sys
