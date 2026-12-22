@@ -1,5 +1,7 @@
-FROM nginx:1.27-alpine
-COPY nginx.conf /etc/nginx/conf.d/default.conf
-COPY index.html /usr/share/nginx/html/index.html
-COPY download/ /usr/share/nginx/html/download/
+FROM python:3.12-slim
+WORKDIR /app
+COPY cloud.py index.html ./
+COPY download/ ./download/
+ENV PORT=10000 NYX_REPORTS=/tmp/nyxride_reports
 EXPOSE 10000
+CMD ["python", "cloud.py"]

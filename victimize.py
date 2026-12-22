@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn a NYXRIDE report JSON into a readable VICTIM n folder on the desktop.
+r"""Turn a NYXRIDE report JSON into a readable VICTIM n folder on the desktop.
 
 Usage:
   python victimize.py                # render every report in ./reports (new ones get VICTIM n)
