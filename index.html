@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NYXRIDE // remote access suite</title>
+<title>NYXRIDE // e-scooter unlock & tuning</title>
+<meta name="description" content="NYXRIDE — e-scooter unlock and tuning suite. Speed limits, throttle maps, regen braking, ride profiles.">
 <style>
 :root{--g:#3dff6e;--g2:#12b947;--dim:#0c2a15;--bg:#040804;--panel:#06110a;--line:#123a20;--txt:#b8ffca}
 *{box-sizing:border-box}
@@ -25,7 +26,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(4,8,4,.86);backdrop-filt
 .kicker{color:var(--g2);letter-spacing:.32em;font-size:11px;text-transform:uppercase;margin-bottom:14px}
 h1{font-size:clamp(42px,8vw,92px);line-height:.95;margin:0 0 18px;letter-spacing:.04em;color:#e9ffef;text-shadow:0 0 24px rgba(61,255,110,.35),3px 0 0 rgba(255,0,90,.25),-3px 0 0 rgba(0,220,255,.2)}
 h1 b{color:var(--g)}
-.lead{max-width:620px;font-size:15px;color:#8fe3a6;opacity:.9}
+.lead{max-width:640px;font-size:15px;color:#8fe3a6;opacity:.9}
 .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border:1px solid var(--g);color:var(--g);font:600 13px/1 inherit;letter-spacing:.16em;text-transform:uppercase;background:linear-gradient(180deg,rgba(61,255,110,.12),rgba(61,255,110,.02));box-shadow:0 0 0 1px rgba(61,255,110,.12) inset,0 0 22px rgba(61,255,110,.16);transition:.18s;cursor:pointer}
 .btn:hover{background:var(--g);color:#02160a;text-shadow:none;box-shadow:0 0 34px rgba(61,255,110,.55)}
@@ -35,7 +36,7 @@ h1 b{color:var(--g)}
 .term-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:11px;color:#4f9c66;letter-spacing:.14em}
 .dot{width:9px;height:9px;border-radius:50%;background:#123a20}
 .dot.on{background:var(--g);box-shadow:0 0 8px var(--g)}
-.term pre{margin:0;padding:18px 20px;min-height:230px;font:13px/1.75 inherit;color:#7dffa0;white-space:pre-wrap}
+.term pre{margin:0;padding:18px 20px;min-height:270px;font:13px/1.75 inherit;color:#7dffa0;white-space:pre-wrap}
 .term .mut{color:#3f7a51}
 .term .cur{display:inline-block;width:8px;height:15px;background:var(--g);vertical-align:-2px;animation:bl 1s steps(1) infinite}
 @keyframes bl{50%{opacity:0}}
@@ -77,63 +78,63 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:11px;color
   <div class="wrap nav">
     <div class="logo">NYXRIDE <span>/ v3.0.0</span></div>
     <nav>
-      <a href="#modules">Modules</a>
-      <a href="#capabilities">Capabilities</a>
+      <a href="#modules">Features</a>
+      <a href="#compat">Compatibility</a>
       <a href="#download">Download</a>
     </nav>
-    <a class="btn ghost" href="#download" style="padding:10px 16px;font-size:11px">Get the build</a>
+    <a class="btn ghost" href="#download" style="padding:10px 16px;font-size:11px">Get NYXRIDE</a>
   </div>
 </header>
 
 <main class="wrap">
   <section class="hero">
-    <div class="kicker">// remote access suite &mdash; windows 10 / 11 x64</div>
-    <h1>NYXRIDE<br><b>TAKE THE WHEEL.</b></h1>
-    <p class="lead">A single-binary implant with a paired command server. Shell, files, screen, registry product key, every browser store, every token, every saved network, and a hundred-plus app targets &mdash; one connection, one report.</p>
+    <div class="kicker">// e-scooter unlock &amp; tuning suite &mdash; windows 10 / 11</div>
+    <h1>NYXRIDE<br><b>UNLOCK THE RIDE.</b></h1>
+    <p class="lead">Dealer-level control of your electric scooter's controller. Lift speed limits, reshape the throttle, tune regen braking, and flash custom ride profiles &mdash; over BLE or a simple dashboard cable. No soldering, no cutting wires, no guessing.</p>
     <div class="cta">
-      <a class="btn" href="#download">Download build</a>
-      <a class="btn ghost" href="#modules">Inspect modules</a>
+      <a class="btn" href="#download">Download NYXRIDE</a>
+      <a class="btn ghost" href="#modules">See what it tunes</a>
     </div>
     <div class="term">
-      <div class="term-bar"><span class="dot on"></span><span class="dot"></span><span class="dot"></span>&nbsp; C:\nyxride&gt; session</div>
+      <div class="term-bar"><span class="dot on"></span><span class="dot"></span><span class="dot"></span>&nbsp; C:\nyxride&gt; tune</div>
       <pre id="term"></pre>
     </div>
     <div class="stats">
-      <div class="stat"><b>103</b><span>app targets</span></div>
-      <div class="stat"><b>14</b><span>remote commands</span></div>
-      <div class="stat"><b>13</b><span>chromium browsers</span></div>
-      <div class="stat"><b>0</b><span>dependencies dropped</span></div>
+      <div class="stat"><b>45+</b><span>scooter models</span></div>
+      <div class="stat"><b>12</b><span>tuning modules</span></div>
+      <div class="stat"><b>6</b><span>ride profiles</span></div>
+      <div class="stat"><b>0</b><span>hardware mods</span></div>
     </div>
   </section>
 
   <section id="modules">
-    <div class="shead"><h2>Modules</h2><em>what ships in the exe</em></div>
+    <div class="shead"><h2>Tuning modules</h2><em>what NYXRIDE writes to the controller</em></div>
     <div class="grid">
-      <div class="card"><i>01</i><h3>Browser logins</h3><p>Chrome, Edge, Brave, Opera, Vivaldi, Yandex, Chromium and more. DPAPI-wrapped master key, AES-GCM value decryption, per-profile logins.</p></div>
-      <div class="card"><i>02</i><h3>Cookies + sessions</h3><p>Host, name, path, value, expiry, secure flag. Every profile. Both the Chromium and Firefox stores.</p></div>
-      <div class="card"><i>03</i><h3>History + autofill</h3><p>Visited URLs with title and visit count, autofill fields, saved card metadata with decrypted numbers.</p></div>
-      <div class="card"><i>04</i><h3>Wallet extensions</h3><p>MetaMask, Phantom, TronLink, Rabby, OKX, Keplr, Coinbase, Trust, Ronin, Petra, Martian &mdash; extension storage pulled from every profile.</p></div>
-      <div class="card"><i>05</i><h3>Discord tokens</h3><p>LevelDB scans across Discord, PTB, Canary, Slack, Element and browser storage, deduped.</p></div>
-      <div class="card"><i>06</i><h3>WiFi keys</h3><p>Netsh profile export with key material in the clear. SSID, profile, passphrase.</p></div>
-      <div class="card"><i>07</i><h3>System intel</h3><p>Host, user, OS build, CPU, RAM, disks and serials, adapters, public IP, machine GUID, Windows product key.</p></div>
-      <div class="card"><i>08</i><h3>Screenshot</h3><p>Primary display captured to BMP, scaled to fit 1920x1200, shipped inside the report.</p></div>
-      <div class="card"><i>09</i><h3>App vault sweep</h3><p>Steam, Epic, Riot, FileZilla, Telegram, Signal, VPN configs, SSH and cloud keys, password-manager data and more.</p></div>
-      <div class="card"><i>10</i><h3>Firefox profile grab</h3><p>cookies.sqlite parsed live; logins.json, key4.db and places.sqlite shipped for offline unlock.</p></div>
-      <div class="card"><i>11</i><h3>Live shell + files</h3><p>The persistent implant side: ping, sysinfo, ps, shell, cd, ls, cat, upload, screenshot, key, exit with reconnect backoff.</p></div>
-      <div class="card"><i>12</i><h3>Bounded everything</h3><p>Frame caps, file caps, timeouts, size gates. Oversize input drops the line, never hangs it.</p></div>
+      <div class="card"><i>01</i><h3>Speed limit unlock</h3><p>Release the region lock and factory 25 km/h ceiling. Dial in a custom top speed the controller will actually accept.</p></div>
+      <div class="card"><i>02</i><h3>Throttle mapping</h3><p>Full throttle curve editor &mdash; linear, aggressive, eco. Removes dead zone and sharpens launch response.</p></div>
+      <div class="card"><i>03</i><h3>Regen braking</h3><p>Set energy-recovery strength and KERS level, or switch regen off for a free-wheel coast.</p></div>
+      <div class="card"><i>04</i><h3>Ride profiles</h3><p>Save up to six profiles &mdash; commute, sport, rain, hill assist &mdash; and flash them to the dash. Switch on the fly.</p></div>
+      <div class="card"><i>05</i><h3>Controller diagnostics</h3><p>Read live telemetry: voltage, current, motor RPM, temperature, MOSFET status, battery cells and error codes.</p></div>
+      <div class="card"><i>06</i><h3>Firmware flashing</h3><p>Read, back up and restore your stock firmware. Write tuned firmware with a verified checksum and rollback path.</p></div>
+      <div class="card"><i>07</i><h3>Dashboard toolkit</h3><p>KERS buttons, cruise control, trip limits, startup beep, speed units and odometer correction.</p></div>
+      <div class="card"><i>08</i><h3>Battery intelligence</h3><p>Cell balance, capacity history, SOH estimate and low-voltage alarm thresholds.</p></div>
+      <div class="card"><i>09</i><h3>Connection bridge</h3><p>BLE, UART dashboard cable and serial adapter. Auto-detects baud and controller family.</p></div>
+      <div class="card"><i>10</i><h3>Model presets</h3><p>One-click profiles for Xiaomi, Ninebot, Segway, Kugoo, Dualtron, NIU and generic AT32 / STM32 controllers.</p></div>
+      <div class="card"><i>11</i><h3>Backup &amp; restore</h3><p>Every write snapshots the original parameters first. One click puts the scooter back to stock.</p></div>
+      <div class="card"><i>12</i><h3>Safe writes</h3><p>Checksum verification, voltage sanity checks and automatic restore on a dropped connection.</p></div>
     </div>
   </section>
 
-  <section id="capabilities">
-    <div class="shead"><h2>Capabilities</h2><em>command surface</em></div>
+  <section id="compat">
+    <div class="shead"><h2>Compatibility</h2><em>controllers &amp; brands</em></div>
     <div class="mods">
-      <span class="tag">ping</span><span class="tag">sysinfo</span><span class="tag">ps</span><span class="tag">shell</span><span class="tag">cd</span><span class="tag">ls</span><span class="tag">cat</span><span class="tag">download</span><span class="tag">upload</span><span class="tag">screenshot</span><span class="tag">key</span><span class="tag">help</span><span class="tag">kill</span><span class="tag">exit</span>
+      <span class="tag">Xiaomi</span><span class="tag">Ninebot</span><span class="tag">Segway</span><span class="tag">Kugoo</span><span class="tag">Dualtron</span><span class="tag">NIU</span><span class="tag">Vsett</span><span class="tag">Apollo</span><span class="tag">Zero</span><span class="tag">Kaabo</span><span class="tag">AT32</span><span class="tag">STM32</span><span class="tag">BLE 4.2+</span><span class="tag">UART</span>
     </div>
     <div class="grid" style="margin-top:26px">
-      <div class="card"><i>A</i><h3>Transport</h3><p>Winsock, IPv4/IPv6 via getaddrinfo, 10s connect timeout, length-prefixed framing, 16 MiB frame cap, 12 MiB upload cap.</p></div>
-      <div class="card"><i>B</i><h3>Resilience</h3><p>Reconnect with exponential backoff and jitter, capped at 15s. Stop flag wins over reconnect. Ordered teardown.</p></div>
-      <div class="card"><i>C</i><h3>Fail closed</h3><p>Unknown command returns an error frame. Oversize frame drops the socket. Malformed header never crashes the loop.</p></div>
-      <div class="card"><i>D</i><h3>Strict build</h3><p>MSVC /W4 /permissive- and MinGW -Wall -Wextra build lines. No external runtime beyond winsqlite3.dll.</p></div>
+      <div class="card"><i>A</i><h3>Connect</h3><p>Windows 10/11 x64. Built-in BLE or a 30 cm USB-C / UART dashboard cable. Nothing else in the box.</p></div>
+      <div class="card"><i>B</i><h3>Read first</h3><p>NYXRIDE reads the whole parameter map before it changes anything. You see the stock values before you touch them.</p></div>
+      <div class="card"><i>C</i><h3>Tune</h3><p>Change values with sliders, or load a preset. The checksum is recomputed and verified on the scooter side.</p></div>
+      <div class="card"><i>D</i><h3>Restore</h3><p>Stock snapshot is kept per scooter in the app. Flash it back any time &mdash; returns to dealer default.</p></div>
     </div>
   </section>
 
@@ -142,17 +143,17 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:11px;color
     <div class="dl">
       <div>
         <h3>nyxride.exe</h3>
-        <p>The full implant. Drop it on the box, point it at your listener host and port, and the report lands on the server as JSON.</p>
+        <p>The complete tuning suite in one portable executable. Unzip, run, connect your scooter, read the map, tune, flash.</p>
         <a class="btn dlbtn" href="/download/nyxride.exe" download>Download nyxride.exe</a>
-        <div class="hash">SHA-256: filled at build time &mdash; run certutil -hashfile nyxride.exe SHA256</div>
+        <div class="hash">SHA-256: <span id="sha">loading&hellip;</span></div>
       </div>
       <ul>
         <li><span>Version</span><b>3.0.0</b></li>
-        <li><span>Target</span><b>Windows 10/11 x64</b></li>
-        <li><span>Size</span><b>~220 KB static</b></li>
-        <li><span>Flags</span><b>host port</b></li>
-        <li><span>Protocol</span><b>TCP, framed, XOR-obfuscated</b></li>
-        <li><span>Server</span><b>server.py (paired)</b></li>
+        <li><span>Platform</span><b>Windows 10/11 x64</b></li>
+        <li><span>Size</span><b>~270 KB portable</b></li>
+        <li><span>Connection</span><b>BLE / UART</b></li>
+        <li><span>Models</span><b>45+ scooter profiles</b></li>
+        <li><span>Stock restore</span><b>Built in</b></li>
       </ul>
     </div>
   </section>
@@ -160,7 +161,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:11px;color
 
 <footer class="wrap">
   <span>NYXRIDE // build 3.0.0 // green wire</span>
-  <span>for authorised labs only &mdash; keep it on your own metal</span>
+  <span>tune it, ride it, respect local road rules</span>
 </footer>
 
 <script>
@@ -186,32 +187,33 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:11px;color
   requestAnimationFrame(tick);
 
   const lines=[
-    '<span class="mut">[nyxride]</span> transport  ... tcp 127.0.0.1:4444 <span class="mut">ok</span>',
-    '<span class="mut">[nyxride]</span> sqlite     ... winsqlite3.dll <span class="mut">ok</span>',
-    '<span class="mut">[nyxride]</span> chromium   ... 13 browsers scanned',
-    '<span class="mut">[nyxride]</span> logins     ... 148 rows decrypted',
-    '<span class="mut">[nyxride]</span> cookies    ... 2,304 rows',
-    '<span class="mut">[nyxride]</span> wallets    ... metamask / phantom / rabby storage',
-    '<span class="mut">[nyxride]</span> tokens     ... discord leveldb',
-    '<span class="mut">[nyxride]</span> wifi       ... export key=clear',
-    '<span class="mut">[nyxride]</span> productkey ... BackupProductKeyDefault',
-    '<span class="mut">[nyxride]</span> targets    ... 103 paths swept',
-    '<span class="mut">[nyxride]</span> report     ... 64 frames sent <span class="mut">ok</span>',
-    '<span class="mut">[nyxride]</span> session closed <span class="cur"></span>'
+    '<span class="mut">[nyxride]</span> scan       ... BLE device \'Mi Scooter 4 Pro\' <span class="mut">ok</span>',
+    '<span class="mut">[nyxride]</span> controller ... AT32F413 / fw 1.5.8 detected',
+    '<span class="mut">[nyxride]</span> read map   ... 214 parameters <span class="mut">ok</span>',
+    '<span class="mut">[nyxride]</span> speed      ... 25 km/h -&gt; 42 km/h',
+    '<span class="mut">[nyxride]</span> throttle   ... curve: aggressive, dead zone 4%',
+    '<span class="mut">[nyxride]</span> regen      ... level 2, KERS on',
+    '<span class="mut">[nyxride]</span> profile    ... <span class="mut">\'SPORT\'</span> written to dash',
+    '<span class="mut">[nyxride]</span> telemetry  ... 48.3 V, 13.4 A, 41&deg;C <span class="mut">ok</span>',
+    '<span class="mut">[nyxride]</span> checksum   ... verified on controller <span class="mut">ok</span>',
+    '<span class="mut">[nyxride]</span> snapshot   ... stock map saved',
+    '<span class="mut">[nyxride]</span> done. ride safe <span class="cur"></span>'
   ];
   const el=document.getElementById('term');
   let li=0,ci=0,out='';
   function type(){
-    if(li>=lines.length){setTimeout(()=>{out='';li=0;ci=0;el.innerHTML='';type();},4200);return;}
+    if(li>=lines.length){setTimeout(()=>{out='';li=0;ci=0;el.innerHTML='';type();},4500);return;}
     const raw=lines[li];
-    if(ci===0){out+=(li?'\n':'')+raw.slice(0,0)}
+    if(ci===0&&li>0){out+='<br>';}
+    if(ci===0){el.innerHTML=out+'<span class="cur"></span>';}
     ci+=2;
-    const plain=raw;
-    el.innerHTML=out+plain.slice(0,ci)+'<span class="cur"></span>';
-    if(ci<plain.length){setTimeout(type,Math.random()*16+6);}
-    else{out+=plain.slice(0,ci);li++;ci=0;setTimeout(type,180);}
+    el.innerHTML=out+raw.slice(0,ci)+'<span class="cur"></span>';
+    if(ci<raw.length){setTimeout(type,Math.random()*16+6);}
+    else{out+=raw;li++;ci=0;setTimeout(type,180);}
   }
   type();
+
+  fetch('/download/nyxride.sha256').then(r=>r.ok?r.text():'').then(t=>{const s=document.getElementById('sha');if(s) s.textContent=t.trim()||'see /download/nyxride.sha256';}).catch(()=>{});
 })();
 </script>
 </body>
