@@ -1,0 +1,5 @@
+stealer.cpp
+src\stealer.cpp(219): warning C4996: 'gethostbyname': Use getaddrinfo() or GetAddrInfoW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+src\stealer.cpp(226): error C2589: '(': illegal token on right side of '::'
+src\stealer.cpp(286): error C2589: '(': illegal token on right side of '::'
+src\stealer.cpp(292): warning C4996: 'getenv': This function or variable may be unsafe. Consider using _dupenv_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
