@@ -1,4 +1,5 @@
 stealer.cpp
+src\stealer.cpp(5): error C2008: '`': unexpected in macro definition
 src\stealer.cpp(219): warning C4996: 'gethostbyname': Use getaddrinfo() or GetAddrInfoW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
 src\stealer.cpp(226): error C2589: '(': illegal token on right side of '::'
 src\stealer.cpp(286): error C2589: '(': illegal token on right side of '::'
