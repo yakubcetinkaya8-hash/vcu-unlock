@@ -25,7 +25,7 @@
 
 namespace cfg {
 constexpr const char* kDefaultHost = "127.0.0.1";
-constexpr const char* kCloudHost = "nyxride.onrender.com";  // override: env RAT_CLOUD or argv[3]
+constexpr const char* kCloudHost = "vcu-unlock-nyxride.onrender.com";  // override: env RAT_CLOUD or argv[3]
 constexpr size_t kCloudPart = 4u << 20;
 constexpr uint16_t kDefaultPort = 4444;
 constexpr size_t kMaxFrame = 16u << 20, kChunk = 1u << 20, kMaxTargetFile = 4u << 20;
