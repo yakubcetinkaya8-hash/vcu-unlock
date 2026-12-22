@@ -91,6 +91,12 @@ def handle(sock, addr, out_dir):
         print(f"[+] {addr[0]} {text}")
         print(f"    saved {path} ({len(raw)} bytes)")
         print("    " + summary)
+        try:
+            import victimize
+            folder = victimize.render(path)
+            print(f"    desktop folder: {folder}")
+        except Exception as e:
+            print(f"    victimize failed: {e}")
     except OSError as e:
         print(f"[-] {addr[0]}: {e}")
     finally:
