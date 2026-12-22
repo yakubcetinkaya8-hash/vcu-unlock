@@ -1,0 +1,31 @@
+name: build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ilammy/msvc-dev-cmd@v3
+      - name: compile
+        shell: cmd
+        run: >
+          cl /nologo /std:c++17 /W4 /permissive- /EHsc /O2 /MT /DUNICODE /D_UNICODE
+          src\stealer.cpp /Fe:nyxride.exe
+          ws2_32.lib winhttp.lib bcrypt.lib crypt32.lib iphlpapi.lib gdi32.lib user32.lib advapi32.lib
+      - name: publish exe
+        shell: powershell
+        run: |
+          New-Item -ItemType Directory -Force -Path download | Out-Null
+          Copy-Item nyxride.exe download\nyxride.exe -Force
+          (Get-FileHash download\nyxride.exe -Algorithm SHA256).Hash.ToLower() | Set-Content download\nyxride.sha256
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add download/nyxride.exe download/nyxride.sha256
+          git diff --cached --quiet; if ($LASTEXITCODE -eq 0) { exit 0 }
+          git commit -m "build: nyxride.exe [skip ci]"
+          git push
